@@ -3,8 +3,10 @@ package com.example.quizapp;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
+import android.widget.ProgressBar;
 import android.widget.TextView;
 
+import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 
 import org.json.JSONArray;
@@ -27,6 +29,7 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private final List<Question> questions = new ArrayList<>();
+    private List<Question> partie = new ArrayList<>();
     private final Random random = new Random();
     private int indexCourant = 0;
     private int score = 0;
@@ -34,8 +37,11 @@ public class MainActivity extends AppCompatActivity {
     private boolean partieTerminee = false;
 
     private TextView textScore;
+    private TextView textCounter;
+    private TextView textCategorie;
     private TextView textQuestion;
     private TextView textFeedback;
+    private ProgressBar progressBar;
     private Button buttonNext;
     private final Button[] buttonsOptions = new Button[4];
 
@@ -45,8 +51,11 @@ public class MainActivity extends AppCompatActivity {
         setContentView(R.layout.activity_main);
 
         textScore = findViewById(R.id.textScore);
+        textCounter = findViewById(R.id.textCounter);
+        textCategorie = findViewById(R.id.textCategorie);
         textQuestion = findViewById(R.id.textQuestion);
         textFeedback = findViewById(R.id.textFeedback);
+        progressBar = findViewById(R.id.progressBar);
         buttonNext = findViewById(R.id.buttonNext);
         buttonsOptions[0] = findViewById(R.id.buttonOption1);
         buttonsOptions[1] = findViewById(R.id.buttonOption2);
@@ -59,9 +68,13 @@ public class MainActivity extends AppCompatActivity {
         }
         buttonNext.setOnClickListener(v -> onSuivant());
 
+        for (Button b : buttonsOptions) {
+            b.setVisibility(View.GONE);
+        }
+
         try {
             chargerQuestions();
-            demarrePartie();
+            afficherDialogMode();
         } catch (Exception e) {
             textQuestion.setText("Erreur de chargement des questions.");
         }
@@ -93,20 +106,33 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 
-    private void demarrePartie() {
+    private void afficherDialogMode() {
+        new AlertDialog.Builder(this)
+                .setTitle("Quiz Culture Générale")
+                .setMessage("Choisissez le nombre de questions")
+                .setPositiveButton("20 questions", (dialog, which) -> demarrePartie(20))
+                .setNeutralButton("50 questions", (dialog, which) -> demarrePartie(50))
+                .setCancelable(false)
+                .show();
+    }
+
+    private void demarrePartie(int nombreQuestions) {
         Collections.shuffle(questions, random);
+        partie = new ArrayList<>(questions.subList(0, Math.min(nombreQuestions, questions.size())));
         indexCourant = 0;
         score = 0;
         partieTerminee = false;
+        progressBar.setMax(partie.size());
         for (Button b : buttonsOptions) {
             b.setVisibility(View.VISIBLE);
+            b.setBackgroundResource(R.drawable.bg_option_normal);
         }
         afficherQuestion();
     }
 
     private void afficherQuestion() {
         repondu = false;
-        Question q = questions.get(indexCourant);
+        Question q = partie.get(indexCourant);
 
         List<String> originales = new ArrayList<>(q.options);
         List<Integer> positions = new ArrayList<>();
@@ -120,10 +146,12 @@ public class MainActivity extends AppCompatActivity {
         }
         q.bonneReponse = positions.indexOf(q.bonneReponse);
 
-        textQuestion.setText(q.categorie + " — " + q.texte);
+        textCategorie.setText(q.categorie);
+        textQuestion.setText(q.texte);
         for (int i = 0; i < 4; i++) {
             buttonsOptions[i].setText(q.options.get(i));
             buttonsOptions[i].setEnabled(true);
+            buttonsOptions[i].setTextColor(getColor(R.color.text_primary));
         }
         textFeedback.setText("");
         buttonNext.setVisibility(View.GONE);
@@ -135,7 +163,7 @@ public class MainActivity extends AppCompatActivity {
             return;
         }
         repondu = true;
-        Question q = questions.get(indexCourant);
+        Question q = partie.get(indexCourant);
         boolean correct = position == q.bonneReponse;
         if (correct) {
             score++;
@@ -143,23 +171,32 @@ public class MainActivity extends AppCompatActivity {
         for (int i = 0; i < 4; i++) {
             buttonsOptions[i].setEnabled(false);
         }
+        buttonsOptions[q.bonneReponse].setBackgroundResource(R.drawable.bg_option_correct);
         buttonsOptions[q.bonneReponse].setText("✔ " + q.options.get(q.bonneReponse));
+        buttonsOptions[q.bonneReponse].setTextColor(getColor(R.color.correct));
         if (!correct) {
+            buttonsOptions[position].setBackgroundResource(R.drawable.bg_option_wrong);
             buttonsOptions[position].setText("✘ " + q.options.get(position));
+            buttonsOptions[position].setTextColor(getColor(R.color.wrong));
+            textFeedback.setText("Mauvaise réponse.");
+            textFeedback.setTextColor(getColor(R.color.wrong));
+        } else {
+            textFeedback.setText("Bonne réponse !");
+            textFeedback.setTextColor(getColor(R.color.correct));
         }
-        textFeedback.setText(correct ? "Bonne réponse !" : "Mauvaise réponse.");
+        progressBar.setProgress(indexCourant + 1);
         majScore();
         buttonNext.setVisibility(View.VISIBLE);
-        buttonNext.setText(indexCourant + 1 < questions.size() ? "Question suivante" : "Voir le score final");
+        buttonNext.setText(indexCourant + 1 < partie.size() ? "Question suivante" : "Voir le score final");
     }
 
     private void onSuivant() {
         if (partieTerminee) {
-            demarrePartie();
+            afficherDialogMode();
             return;
         }
         indexCourant++;
-        if (indexCourant < questions.size()) {
+        if (indexCourant < partie.size()) {
             afficherQuestion();
         } else {
             afficherScoreFinal();
@@ -169,8 +206,12 @@ public class MainActivity extends AppCompatActivity {
     private void afficherScoreFinal() {
         partieTerminee = true;
         textScore.setText("Score final");
-        textQuestion.setText("Partie terminée !");
-        textFeedback.setText("Votre score : " + score + " / " + questions.size());
+        textCounter.setText("");
+        textCategorie.setText("Partie terminée");
+        textQuestion.setText("Bravo, partie terminée !");
+        textFeedback.setText("Votre score : " + score + " / " + partie.size());
+        textFeedback.setTextColor(getColor(R.color.primary));
+        progressBar.setProgress(partie.size());
         for (Button b : buttonsOptions) {
             b.setVisibility(View.GONE);
         }
@@ -179,7 +220,7 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void majScore() {
-        textScore.setText("Score : " + score + " / " + questions.size()
-                + "   (question " + (indexCourant + 1) + ")");
+        textScore.setText("Score : " + score + " / " + partie.size());
+        textCounter.setText("Question " + (indexCourant + 1) + " / " + partie.size());
     }
 }
