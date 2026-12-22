@@ -2,6 +2,7 @@ name: Build Android APK
 
 on:
   workflow_dispatch:
+  pull_request:
   push:
     branches: [main]
 
@@ -14,35 +15,6 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-
-      - name: Restore original Android project
-        run: |
-          test -f QuizApp.zip
-          mkdir -p /tmp/quizapp-source
-          unzip -oq QuizApp.zip -d /tmp/quizapp-source
-          test -f /tmp/quizapp-source/QuizApp/gradlew
-          cp -a /tmp/quizapp-source/QuizApp/. .
-          chmod +x gradlew
-          test -f app/src/main/assets/questions.json
-
-      - name: Configure Maven repositories
-        run: |
-          cat > settings.gradle <<'EOF'
-          pluginManagement {
-              repositories {
-                  google()
-                  mavenCentral()
-                  gradlePluginPortal()
-              }
-          }
-          dependencyResolutionManagement {
-              repositories {
-                  google()
-                  mavenCentral()
-              }
-          }
-          EOF
-          cat /tmp/quizapp-source/QuizApp/settings.gradle >> settings.gradle
 
       - name: Set up Java
         uses: actions/setup-java@v4

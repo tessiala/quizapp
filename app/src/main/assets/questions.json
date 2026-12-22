@@ -1,0 +1,5590 @@
+[
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale de l'Australie ?",
+  "options": [
+   "Sydney",
+   "Melbourne",
+   "Canberra",
+   "Perth"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel est le plus long fleuve de France ?",
+  "options": [
+   "La Seine",
+   "Le Rhône",
+   "La Garonne",
+   "La Loire"
+  ],
+  "reponse": 3
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel pays compte le plus d'habitants au monde ?",
+  "options": [
+   "La Chine",
+   "L'Inde",
+   "Les États-Unis",
+   "L'Indonésie"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la plus grande île du monde ?",
+  "options": [
+   "Le Groenland",
+   "Madagascar",
+   "Bornéo",
+   "L'Islande"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Dans quel pays se trouve la ville de Marrakech ?",
+  "options": [
+   "L'Algérie",
+   "La Tunisie",
+   "Le Maroc",
+   "La Mauritanie"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel est le plus petit État indépendant du monde ?",
+  "options": [
+   "Monaco",
+   "Saint-Marin",
+   "Le Vatican",
+   "Andorre"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle mer sépare l'Europe de l'Afrique ?",
+  "options": [
+   "La mer Noire",
+   "La mer Méditerranée",
+   "La mer Baltique",
+   "La mer Rouge"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Dans quel pays l'Amazone se jette-t-il dans l'océan Atlantique ?",
+  "options": [
+   "Au Pérou",
+   "En Colombie",
+   "Au Brésil",
+   "En Venezuela"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale du Canada ?",
+  "options": [
+   "Toronto",
+   "Montréal",
+   "Vancouver",
+   "Ottawa"
+  ],
+  "reponse": 3
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel est le plus grand désert chaud du monde ?",
+  "options": [
+   "Le Sahara",
+   "Le Kalahari",
+   "Le Gobi",
+   "Le désert d'Atakama"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle chaîne de montagnes forme une frontière traditionnelle entre l'Europe et l'Asie ?",
+  "options": [
+   "Le Caucase",
+   "L'Oural",
+   "Les Carpates",
+   "Les Alpes"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel est le plus grand océan du monde ?",
+  "options": [
+   "L'Atlantique",
+   "L'Indien",
+   "L'Arctique",
+   "Le Pacifique"
+  ],
+  "reponse": 3
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale de l'Égypte ?",
+  "options": [
+   "Alexandrie",
+   "Le Caire",
+   "Louxor",
+   "Gizeh"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel pays européen a pour capitale Lisbonne ?",
+  "options": [
+   "L'Espagne",
+   "Le Portugal",
+   "La Grèce",
+   "L'Italie"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la plus haute montagne des Alpes ?",
+  "options": [
+   "Le Cervin",
+   "Le Mont Blanc",
+   "L'Eiger",
+   "Le Grossglockner"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale de la Corée du Sud ?",
+  "options": [
+   "Busan",
+   "Séoul",
+   "Incheon",
+   "Pyongyang"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel fleuve traverse Paris ?",
+  "options": [
+   "La Loire",
+   "Le Rhône",
+   "La Seine",
+   "La Garonne"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel pays européen est souvent décrit comme ayant la forme d'une botte ?",
+  "options": [
+   "L'Espagne",
+   "La Portugal",
+   "L'Italie",
+   "La Croatie"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la plus longue chaîne de montagnes du monde ?",
+  "options": [
+   "L'Himalaya",
+   "Les Rocheuses",
+   "Les Andes",
+   "Les Alpes"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel est le plus grand pays d'Afrique en superficie ?",
+  "options": [
+   "L'Égypte",
+   "L'Algérie",
+   "La République démocratique du Congo",
+   "Le Soudan"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle capitale est surnommée la Ville Lumière ?",
+  "options": [
+   "Rome",
+   "Paris",
+   "Bruxelles",
+   "Vienne"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Dans quel pays se trouve le Machu Picchu ?",
+  "options": [
+   "Au Pérou",
+   "En Bolivie",
+   "Au Mexique",
+   "En Équateur"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale de la Nouvelle-Zélande ?",
+  "options": [
+   "Auckland",
+   "Wellington",
+   "Christchurch",
+   "Hamilton"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel détroit sépare l'Europe de l'Afrique ?",
+  "options": [
+   "Le détroit de Messine",
+   "Le détroit de Gibraltar",
+   "Le bosphore",
+   "Le détroit de Béring"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la plus grande île de la mer Méditerranée ?",
+  "options": [
+   "La Sardaigne",
+   "La Corse",
+   "La Sicile",
+   "Chypre"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Dans quel pays se trouve la ville de Tombouctou ?",
+  "options": [
+   "Le Niger",
+   "Le Tchad",
+   "Le Mali",
+   "La Mauritanie"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale du Japon ?",
+  "options": [
+   "Kyoto",
+   "Osaka",
+   "Tokyo",
+   "Sapporo"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel fleuve traverse Le Caire ?",
+  "options": [
+   "Le Nil",
+   "Le Niger",
+   "Le Congo",
+   "Le Zambèze"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale de la Norvège ?",
+  "options": [
+   "Bergen",
+   "Oslo",
+   "Trondheim",
+   "Stavanger"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Bora Bora fait partie de quel territoire français ?",
+  "options": [
+   "La Polynésie française",
+   "La Nouvelle-Calédonie",
+   "Wallis-et-Futuna",
+   "Mayotte"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale de l'Argentine ?",
+  "options": [
+   "Córdoba",
+   "Buenos Aires",
+   "Rosario",
+   "Mendoza"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel océan borde la côte ouest de l'Afrique ?",
+  "options": [
+   "Le Pacifique",
+   "L'Indien",
+   "L'Atlantique",
+   "L'Arctique"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale de la Suisse ?",
+  "options": [
+   "Zurich",
+   "Genève",
+   "Berne",
+   "Lausanne"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel est le lac le plus profond du monde ?",
+  "options": [
+   "Le lac Supérieur",
+   "Le lac Tanganyika",
+   "Le lac Bajkal",
+   "La mer Caspienne"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Dans quel pays se trouve la ville antique de Pétra ?",
+  "options": [
+   "L'Arabie saoudite",
+   "L'Égypte",
+   "La Jordanie",
+   "L'Irak"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale de la Grèce ?",
+  "options": [
+   "Thessalonique",
+   "Athènes",
+   "Patras",
+   "Héraklion"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel est le plus grand désert d'Australie ?",
+  "options": [
+   "Le grand désert de Gibson",
+   "Le grand désert de Victoria",
+   "Le désert de Simpson",
+   "Le désert de Tanami"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel pays a pour capitale Bangkok ?",
+  "options": [
+   "Le Vietnam",
+   "La Thaïlande",
+   "La Malaisie",
+   "Myanmar"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la plus haute chute d'eau du monde ?",
+  "options": [
+   "Les chutes Victoria",
+   "Les chutes du Niagara",
+   "La chute d'Angel",
+   "Les chutes d'Iguazu"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel pays d'Asie du Sud-Est est composé de plus de 17 000 îles ?",
+  "options": [
+   "Les Philippines",
+   "L'Indonésie",
+   "La Malaisie",
+   "Les Fidji"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle mer se trouve à l'ouest de l'Italie ?",
+  "options": [
+   "La mer Adriatique",
+   "La mer Tyrrhénienne",
+   "La mer Égée",
+   "La mer Noire"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel fleuve traverse Budapest ?",
+  "options": [
+   "Le Rhin",
+   "Le Danube",
+   "La Vistule",
+   "L'Elbe"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale de l'Islande ?",
+  "options": [
+   "Reykjavik",
+   "Akureyri",
+   "Selfoss",
+   "Keflavik"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Dans quel pays se trouve la capitale Dakar ?",
+  "options": [
+   "Le Mali",
+   "Le Sénégal",
+   "La Gambie",
+   "La Guinée"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Dans quel pays se trouve la ville du Cap ?",
+  "options": [
+   "Le Namibia",
+   "L'Afrique du Sud",
+   "Le Lesotho",
+   "Le Zimbabwe"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel océan borde l'Australie à l'est ?",
+  "options": [
+   "L'Indien",
+   "Le Pacifique",
+   "L'Atlantique",
+   "L'Arctique"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale du Maroc ?",
+  "options": [
+   "Casablanca",
+   "Marrakech",
+   "Fès",
+   "Rabat"
+  ],
+  "reponse": 3
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel détroit sépare la Russie de l'Alaska ?",
+  "options": [
+   "Le détroit de Magellan",
+   "Le détroit de Béring",
+   "Le détroit d'Ormuz",
+   "Le détroit de Dover"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la plus longue frontière terrestre entre deux pays au monde ?",
+  "options": [
+   "La frontière entre la Chine et la Russie",
+   "La frontière entre le Canada et les États-Unis",
+   "La frontière entre l'Argentine et le Brésil",
+   "La frontière entre l'Australie et la Papouasie-Nouvelle-Guinée"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle capitale est traversée par la Tamise ?",
+  "options": [
+   "Londres",
+   "Oxford",
+   "Édimbourg",
+   "Dublin"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale de la Finlande ?",
+  "options": [
+   "Tampere",
+   "Turku",
+   "Helsinki",
+   "Oulu"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel pays a pour capitale Ankara ?",
+  "options": [
+   "La Grèce",
+   "La Bulgarie",
+   "La Turquie",
+   "L'Iran"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel est le plus grand lac d'Afrique ?",
+  "options": [
+   "Le lac Tanganyika",
+   "Le lac Victoria",
+   "Le lac Tchad",
+   "Le lac Malawi"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Dans quel pays se trouve le mont Kilimandjaro ?",
+  "options": [
+   "Le Kenya",
+   "L'Ouganda",
+   "La Tanzanie",
+   "L'Éthiopie"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quels sont les deux seuls pays d'Amérique du Sud sans accès à la mer ?",
+  "options": [
+   "Le Chili et l'Équateur",
+   "La Bolivie et le Paraguay",
+   "L'Uruguay et le Paraguay",
+   "La Bolivie et le Chili"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale de la Colombie ?",
+  "options": [
+   "Medellín",
+   "Carthagène",
+   "Bogotá",
+   "Cali"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel est le plus grand pays du monde en superficie ?",
+  "options": [
+   "Le Canada",
+   "La Chine",
+   "Les États-Unis",
+   "La Russie"
+  ],
+  "reponse": 3
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle mer se trouve à l'ouest de l'Inde ?",
+  "options": [
+   "Le golfe du Bengale",
+   "La mer d'Arabie",
+   "La mer Rouge",
+   "Le golfe Persique"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale de l'Espagne ?",
+  "options": [
+   "Barcelone",
+   "Valence",
+   "Séville",
+   "Madrid"
+  ],
+  "reponse": 3
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale de l'Autriche ?",
+  "options": [
+   "Salzbourg",
+   "Graz",
+   "Vienne",
+   "Innsbruck"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la plus grande île des Antilles ?",
+  "options": [
+   "Hispaniola",
+   "Cuba",
+   "La Jamaïque",
+   "Porto Rico"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel désert sud-africain est célèbre pour ses dunes de sable rouge ?",
+  "options": [
+   "Le désert du Namib",
+   "Le désert du Kalahari",
+   "Le désert du Sahara",
+   "Le désert du Rio Grande"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale de l'Éthiopie ?",
+  "options": [
+   "Addis-Abeba",
+   "Le Caire",
+   "Nairobi",
+   "Khartoum"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Géographie",
+  "question": "La Valette est la capitale de quel pays ?",
+  "options": [
+   "Chypre",
+   "Malte",
+   "La Crète",
+   "L'Albanie"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel canal relie la mer Rouge à la mer Méditerranée ?",
+  "options": [
+   "Le canal de Panama",
+   "Le canal de Suez",
+   "Le canal de Kiel",
+   "Le canal de Corinthe"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale de la Suède ?",
+  "options": [
+   "Göteborg",
+   "Malmö",
+   "Stockholm",
+   "Uppsala"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la plus grande île des îles Britanniques ?",
+  "options": [
+   "L'Irlande",
+   "La Grande-Bretagne",
+   "Islande",
+   "Man"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale de l'Irlande ?",
+  "options": [
+   "Belfast",
+   "Dublin",
+   "Cork",
+   "Galway"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Comment est surnommée la région du Tibet ?",
+  "options": [
+   "Le toit du monde",
+   "Le grenier de l'Europe",
+   "Le cœur de l'Asie",
+   "Le pays des mille lacs"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale de la Mongolie ?",
+  "options": [
+   "Harbin",
+   "Oulan-Bator",
+   "Tianjin",
+   "Xi'an"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la plus grande île du Japon ?",
+  "options": [
+   "Hokkaido",
+   "Kyushu",
+   "Honshu",
+   "Shikoku"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale du Pérou ?",
+  "options": [
+   "Cusco",
+   "Lima",
+   "Quito",
+   "La Paz"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel est l'endroit le plus bas à la surface des terres émergées ?",
+  "options": [
+   "Les abysses",
+   "Le rivage de la mer Morte",
+   "Le désert du Turfan",
+   "La vallée de la Mort"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel est le plus petit océan du monde ?",
+  "options": [
+   "L'Atlantique",
+   "L'Indien",
+   "L'Arctique",
+   "Le Pacifique"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle ville italienne est surnommée la Sérénissime ?",
+  "options": [
+   "Gênes",
+   "Venise",
+   "Naples",
+   "Turin"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel fleuve traverse Kinshasa ?",
+  "options": [
+   "Le Niger",
+   "Le Zambèze",
+   "Le Congo",
+   "L'Oubangui"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale de la Tunisie ?",
+  "options": [
+   "Tunis",
+   "Sfax",
+   "Sousse",
+   "Bizerte"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle ville est la capitale de la Catalogne ?",
+  "options": [
+   "Madrid",
+   "Valence",
+   "Barcelone",
+   "Bilbao"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "La Réunion est un département d'outre-mer français situé dans quel océan ?",
+  "options": [
+   "L'Atlantique",
+   "Le Pacifique",
+   "L'Indien",
+   "L'Arctique"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle métropole turque s'étend sur deux continents ?",
+  "options": [
+   "Ankara",
+   "Izmir",
+   "Istanbul",
+   "Bursa"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale de la Malaisie ?",
+  "options": [
+   "George Town",
+   "Kuala Lumpur",
+   "Johor Bahru",
+   "Kota Kinabalu"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel grand désert se trouve aux États-Unis et au Mexique ?",
+  "options": [
+   "Le désert de Sonora",
+   "Le désert de Chihuahua",
+   "Le désert de Mohave",
+   "Le grand bassin"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale de la Jordanie ?",
+  "options": [
+   "Beyrouth",
+   "Damas",
+   "Amman",
+   "Riyad"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la plus grande ville de France ?",
+  "options": [
+   "Marseille",
+   "Lyon",
+   "Paris",
+   "Toulouse"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale de la Lituanie ?",
+  "options": [
+   "Riga",
+   "Tallinn",
+   "Vilnius",
+   "Kaunas"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quel est le plus long fleuve d'Asie ?",
+  "options": [
+   "Le Mékong",
+   "Le Gange",
+   "Le Yangtsé",
+   "L'Indus"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle mer se trouve à l'est de la Grèce ?",
+  "options": [
+   "La mer Égée",
+   "La mer Ionienne",
+   "La mer Ligure",
+   "La mer Baltique"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle est la capitale de l'Uruguay ?",
+  "options": [
+   "Buenos Aires",
+   "Montevideo",
+   "Santiago",
+   "La Paz"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle région polaire forme le plus grand désert du monde ?",
+  "options": [
+   "L'Antarctique",
+   "L'Arctique",
+   "Le Groenland",
+   "Le Sahara"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Géographie",
+  "question": "Quelle ville est la capitale de la Guyane française ?",
+  "options": [
+   "Fort-de-France",
+   "Cayenne",
+   "Papeete",
+   "Nouméa"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "En quelle année a commencé la Révolution française ?",
+  "options": [
+   "1789",
+   "1799",
+   "1815",
+   "1848"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Qui a été le premier empereur des Français ?",
+  "options": [
+   "Napoléon Ier",
+   "Louis XVI",
+   "Charlemagne",
+   "Napoléon III"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Histoire",
+  "question": "En quelle année la Seconde Guerre mondiale s'est-elle terminée en Europe ?",
+  "options": [
+   "1918",
+   "1939",
+   "1945",
+   "1950"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quel événement a déclenché la Première Guerre mondiale ?",
+  "options": [
+   "L'invasion de la Pologne",
+   "L'attentat de Sarajevo",
+   "La crise de Cuba",
+   "La chute du mur de Berlin"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle reine d'Égypte a eu des liaisons avec Jules César et Marc Antoine ?",
+  "options": [
+   "Nfertiti",
+   "Cléopâtre",
+   "Hatshepsout",
+   "Nefertari"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quel mur est tombé en 1989 ?",
+  "options": [
+   "Le mur d'Antan",
+   "Le mur de Berlin",
+   "Le mur de Prague",
+   "Le limes romain"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quel empereur romain a fait construire un mur en Grande-Bretagne ?",
+  "options": [
+   "Jules César",
+   "Auguste",
+   "Hadrien",
+   "Néron"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Qui était le roi de France en 1789 ?",
+  "options": [
+   "Louis XIV",
+   "Louis XV",
+   "Louis XVI",
+   "Charles X"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle bataille de 1815 a vu la défaite définitive de Napoléon ?",
+  "options": [
+   "Austerlitz",
+   "Waterloo",
+   "Rivoli",
+   "Iéna"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Qui a lancé un appel à la Résistance depuis Londres le 18 juin 1940 ?",
+  "options": [
+   "Philippe Pétain",
+   "Charles de Gaulle",
+   "Jean Moulin",
+   "Georges Clemenceau"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle civilisation a construit les pyramides de Gizeh ?",
+  "options": [
+   "Les Mésopotamiens",
+   "Les Égyptiens",
+   "Les Grecs",
+   "Les Romains"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quel empereur romain a régné pendant l'incendie de Rome en 64 ?",
+  "options": [
+   "Trajan",
+   "Néron",
+   "Caligula",
+   "Commode"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle guerre a opposé la France et l'Angleterre de 1337 à 1453 ?",
+  "options": [
+   "La guerre de Trente Ans",
+   "La guerre de Cent Ans",
+   "La guerre de Sécession",
+   "La guerre des Deux Roses"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle jeune femme française est célèbre pour avoir porté les troupes françaises pendant la guerre de Cent Ans ?",
+  "options": [
+   "Jeanne d'Arc",
+   "Catherine de Medici",
+   "Aliénor d'Aquitaine",
+   "Marie-Antoinette"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle civilisation a construit le Colisée ?",
+  "options": [
+   "Les Grecs",
+   "Les Égyptiens",
+   "Les Romains",
+   "Les Gaulois"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Histoire",
+  "question": "En quelle année les États-Unis ont-ils déclaré leur indépendance ?",
+  "options": [
+   "1765",
+   "1776",
+   "1787",
+   "1803"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Qui était le premier président des États-Unis ?",
+  "options": [
+   "Thomas Jefferson",
+   "Abraham Lincoln",
+   "George Washington",
+   "John Adams"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Histoire",
+  "question": "En quelle année a eu lieu la Révolution russe ?",
+  "options": [
+   "1905",
+   "1914",
+   "1917",
+   "1922"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Qui était le dernier tsar de Russie ?",
+  "options": [
+   "Alexandre II",
+   "Nicolas II",
+   "Pierre le Grand",
+   "Ivan le Terrible"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Dans quelle région actuelle les Incas ont-ils bâti leur empire ?",
+  "options": [
+   "Les Andes du Pérou",
+   "La vallée du Nil",
+   "La Mésoamérique",
+   "La Mésopotamie"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quel pharaon doit sa célébrité à la découverte de sa tombe en 1922 ?",
+  "options": [
+   "Ramsès II",
+   "Toutânkhamon",
+   "Khéops",
+   "Akhenaton"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle bataille navale de 1805 a vu la victoire de l'amiral Nelson ?",
+  "options": [
+   "La bataille de Trafalgar",
+   "La bataille de l'Ark",
+   "La bataille de Salamine",
+   "La bataille d'Aboukir"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Qui était le premier empereur romain ?",
+  "options": [
+   "Jules César",
+   "Auguste",
+   "Néron",
+   "Constantin"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle cité antique a été ensevelie par l'éruption du Vésuve en 79 ?",
+  "options": [
+   "Hercule",
+   "Pompéi",
+   "Ravenne",
+   "Syracuse"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quel traité de 1919 a officiellement mis fin à la Première Guerre mondiale ?",
+  "options": [
+   "Le traité de Versailles",
+   "Le traité de Paris",
+   "Le traité de Rome",
+   "Le traité de Vienne"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Qui était le dirigeant de l'Allemagne nazie de 1933 à 1945 ?",
+  "options": [
+   "Heinrich Himmler",
+   "Adolf Hitler",
+   "Hermann Göring",
+   "Joseph Goebbels"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quel pays a été le premier à envoyer un être humain dans l'espace ?",
+  "options": [
+   "Les États-Unis",
+   "L'URSS",
+   "L'Allemagne",
+   "La France"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "En quelle année Youri Gagarine a-t-il effectué son vol spatial ?",
+  "options": [
+   "1957",
+   "1961",
+   "1965",
+   "1969"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle reine du Royaume-Uni a régné pendant une grande partie du XIXe siècle ?",
+  "options": [
+   "Anne",
+   "Victoria",
+   "Élisabeth Ire",
+   "Marie Stuart"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle civilisation mésoaméricaine a construit Chichen Itza ?",
+  "options": [
+   "Les Aztèques",
+   "Les Mayas",
+   "Les Incas",
+   "Les Olèques"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Constantinople était la capitale de quel empire ?",
+  "options": [
+   "De l'Empire romain d'Occident",
+   "De l'Empire byzantin",
+   "De l'Empire carolingien",
+   "De l'Empire ottoman"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle guerre a opposé le Nord et le Sud des États-Unis dans les années 1860 ?",
+  "options": [
+   "La guerre d'indépendance",
+   "La guerre de Sécession",
+   "La guerre de Crimée",
+   "La guerre du Vietnam"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Carthage était située sur le territoire de quel pays actuel ?",
+  "options": [
+   "La Libye",
+   "L'Algérie",
+   "La Tunisie",
+   "L'Égypte"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Sur quelle île Napoléon a-t-il été exilé pour la dernière fois ?",
+  "options": [
+   "L'Elbe",
+   "Sainte-Hélène",
+   "Corse",
+   "Malte"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quel général romain a vaincu les Gaulois à Alésia en -52 ?",
+  "options": [
+   "Pompée",
+   "Jules César",
+   "Antoine",
+   "Auguste"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle langue était la langue officielle de l'Empire romain ?",
+  "options": [
+   "Le grec",
+   "Le latin",
+   "L'araméen",
+   "L'etrusque"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle civilisation a développé l'écriture cunéiforme ?",
+  "options": [
+   "Les Sumériens",
+   "Les Égyptiens",
+   "Les Phéniciens",
+   "Les Hittites"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle était la capitale de l'empire inca ?",
+  "options": [
+   "Quito",
+   "Cusco",
+   "La Paz",
+   "Lima"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "En quelle année a eu lieu la chute de l'Empire romain d'Occident ?",
+  "options": [
+   "410",
+   "476",
+   "529",
+   "641"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Attila était le chef de quel peuple ?",
+  "options": [
+   "Les Goths",
+   "Les Huns",
+   "Les Vandales",
+   "Les Francs"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle ville était le cœur de l'Empire romain ?",
+  "options": [
+   "Athènes",
+   "Rome",
+   "Carthage",
+   "Alexandrie"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quel empereur romain a légalisé le christianisme avec l'édit de Milan en 313 ?",
+  "options": [
+   "Néron",
+   "Trajan",
+   "Constantin",
+   "Théodose"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Histoire",
+  "question": "L'attaque de Pearl Harbor a eu lieu en quelle année ?",
+  "options": [
+   "1939",
+   "1941",
+   "1943",
+   "1945"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quel général américain a commandé les forces alliées lors du débarquement de Normandie ?",
+  "options": [
+   "Patton",
+   "Montgomery",
+   "Eisenhower",
+   "MacArthur"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Le débarquement de Normandie a eu lieu quel jour ?",
+  "options": [
+   "Le 6 juin 1944",
+   "Le 8 mai 1945",
+   "Le 14 juillet 1944",
+   "Le 1er septembre 1939"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle civilisation a construit la cité de Tenochtitlan ?",
+  "options": [
+   "Les Mayas",
+   "Les Incas",
+   "Les Aztèques",
+   "Les Olèques"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Stonehenge a été construit par quelles populations ?",
+  "options": [
+   "Les Romains",
+   "Des populations néolithiques",
+   "Les Égyptiens",
+   "Les Vikings"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Qui était le chef de la révolte des esclaves en Italie au Ier siècle av. J.-C. ?",
+  "options": [
+   "Spartacus",
+   "Vercingétorix",
+   "Catiline",
+   "Sparte"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle ville française actuelle était la cité romaine de Lugdunum ?",
+  "options": [
+   "Paris",
+   "Lyon",
+   "Marseille",
+   "Nîmes"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Qui était le chef gaulois vaincu à Alésia ?",
+  "options": [
+   "Arioviste",
+   "Vercingétorix",
+   "Ambiorix",
+   "Indutiomare"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Qui était le dirigeant de l'URSS pendant la Seconde Guerre mondiale ?",
+  "options": [
+   "Lénine",
+   "Staline",
+   "Khrouchtchev",
+   "Béria"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle conférence de février 1945 a réuni Roosevelt, Churchill et Staline ?",
+  "options": [
+   "La conférence de Potsdam",
+   "La conférence de Yalta",
+   "La conférence de Paris",
+   "La conférence de Genève"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Selon la tradition catholique, qui est considéré comme le premier pape ?",
+  "options": [
+   "Saint Paul",
+   "Saint Pierre",
+   "Saint André",
+   "Saint Jean"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Les croisades visaient à reprendre quelle ville aux musulmans ?",
+  "options": [
+   "Rome",
+   "Jérusalem",
+   "Constantinople",
+   "Damas"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quel empereur byzantin a fait construire la Sainte-Sophie ?",
+  "options": [
+   "Héraclite",
+   "Justinien",
+   "Héraclius",
+   "Basile Ier"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle dynastie a régné sur la France de 987 à 1328 ?",
+  "options": [
+   "Les Mérovingiens",
+   "Les Carolingiens",
+   "Les Capétiens",
+   "Les Valois"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle bataille de 732 a arrêté l'avancée musulmane en Europe ?",
+  "options": [
+   "La bataille de Poitiers",
+   "La bataille de Hastings",
+   "La bataille de Tolbiac",
+   "La bataille d'Avaricum"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle expédition a réalisé le premier tour du monde achevé, terminé en 1522 ?",
+  "options": [
+   "L'expédition de Colomb",
+   "L'expédition de Magellan-Elcano",
+   "L'expédition de Vespucci",
+   "L'expédition de Drake"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle guerre a opposé Athènes et Sparte aux Ve et IVe siècles av. J.-C. ?",
+  "options": [
+   "Les guerres médiques",
+   "La guerre du Péloponnèse",
+   "Les guerres puniques",
+   "La guerre de Troie"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Qui était le maître d'Alexandre le Grand ?",
+  "options": [
+   "Platon",
+   "Socrate",
+   "Aristote",
+   "Diogène"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle cité était dirigée par Périclès au Ve siècle av. J.-C. ?",
+  "options": [
+   "Sparte",
+   "Athènes",
+   "Corinthe",
+   "Thèbes"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quel peuple a envahi Rome en 410 ?",
+  "options": [
+   "Les Wisigoths",
+   "Les Huns",
+   "Les Francs",
+   "Les Lombards"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Qui était le dernier empereur romain d'Occident ?",
+  "options": [
+   "Romulus Augustule",
+   "Justinien",
+   "Majorien",
+   "Odoacre"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle ère a suivi la chute de Rome en Occident ?",
+  "options": [
+   "L'Antiquité",
+   "Le Moyen Âge",
+   "La Renaissance",
+   "Les Temps modernes"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Charlemagne était roi de quel peuple ?",
+  "options": [
+   "Les Saxons",
+   "Les Francs",
+   "Les Goths",
+   "Les Slaves"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quel traité de 843 a divisé l'empire carolingien ?",
+  "options": [
+   "Le traité de Verdun",
+   "Le traité de Strasbourg",
+   "Le traité de Paris",
+   "Le traité d'Aix-la-Chapelle"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle épidémie a décimé l'Europe au XIVe siècle ?",
+  "options": [
+   "Le choléra",
+   "La peste noire",
+   "La grippe espagnole",
+   "La variole"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Qui a développé l'imprimerie à caractères mobiles en Europe ?",
+  "options": [
+   "Léonard de Vinci",
+   "Gutenberg",
+   "Erasme",
+   "Colomb"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Vers quelle année Gutenberg a-t-il imprimé sa Bible ?",
+  "options": [
+   "1350",
+   "1455",
+   "1512",
+   "1600"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle expédition a atteint l'Amérique en 1492 ?",
+  "options": [
+   "L'expédition de Vasco de Gamma",
+   "L'expédition de Christophe Colomb",
+   "L'expédition de Magellan",
+   "L'expédition de Cortés"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Qui a conquis l'empire inca au XVIe siècle ?",
+  "options": [
+   "Hernán Cortés",
+   "Francisco Pizarro",
+   "Vasco de Gamma",
+   "Pedro Alvarado"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelles sont les deux principales puissances coloniales en Amérique du Sud au XVIe siècle ?",
+  "options": [
+   "La France et l'Angleterre",
+   "L'Espagne et le Portugal",
+   "Les Pays-Bas et la France",
+   "Le Portugal et l'Angleterre"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Dans quel pays la Révolution industrielle a-t-elle commencé ?",
+  "options": [
+   "La France",
+   "L'Allemagne",
+   "Le Royaume-Uni",
+   "Les États-Unis"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle figure a été un artisan majeur de l'unification de l'Italie au XIXe siècle ?",
+  "options": [
+   "Cavour",
+   "Garibaldi",
+   "Mazzini",
+   "Bismarck"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Qui a été le premier chancelier de l'Allemagne unie en 1871 ?",
+  "options": [
+   "Guillaume Ier",
+   "Bismarck",
+   "Hitler",
+   "Ebert"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "L'invasion de la Pologne en 1939 a déclenché quelle guerre ?",
+  "options": [
+   "La Première Guerre mondiale",
+   "La Seconde Guerre mondiale",
+   "La guerre de Crimée",
+   "La guerre de Trente Ans"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle organisation a été créée en 1945 pour maintenir la paix ?",
+  "options": [
+   "L'OTAN",
+   "L'ONU",
+   "La CEE",
+   "Le pacte de Varsovie"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle déclaration fondamentale a été adoptée en France en 1789 ?",
+  "options": [
+   "La Déclaration des droits de l'homme et du citoyen",
+   "La Constitution de 1791",
+   "Le Code civil",
+   "La Charte de 1814"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Histoire",
+  "question": "La IIe République française a été proclamée en quelle année ?",
+  "options": [
+   "1830",
+   "1848",
+   "1870",
+   "1875"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle guerre a opposé la France à la Prusse en 1870 ?",
+  "options": [
+   "La guerre de Crimée",
+   "La guerre franco-prussienne",
+   "La guerre de Cent Ans",
+   "La guerre d'Indépendance"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Comment s'appelait le régime en place en France de 1871 à 1940 ?",
+  "options": [
+   "La IIe République",
+   "La IIIe République",
+   "Le Second Empire",
+   "La IVe République"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle crise de 1962 a failli déclencher une guerre nucléaire ?",
+  "options": [
+   "La crise de Suez",
+   "La crise des missiles de Cuba",
+   "La crise de Berlin",
+   "La crise du canal de Panama"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "En quelle année le premier homme a-t-il marché sur la Lune ?",
+  "options": [
+   "1959",
+   "1965",
+   "1969",
+   "1972"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Qui était le commandant de bord d'Apollo 11 ?",
+  "options": [
+   "Buzz Aldrin",
+   "Neil Armstrong",
+   "Michael Collins",
+   "Youri Gagarine"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle organisation militaire de l'Est a été dissoute en 1991 ?",
+  "options": [
+   "L'OTAN",
+   "Le pacte de Varsovie",
+   "La CEE",
+   "Le Cominform"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quelle guerre a opposé la Corée du Nord et la Corée du Sud dans les années 1950 ?",
+  "options": [
+   "La guerre de Corée",
+   "La guerre du Vietnam",
+   "La guerre du Golfe",
+   "La guerre de Sécession"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Qui était le premier président noir d'Afrique du Sud ?",
+  "options": [
+   "Desmond Tutu",
+   "Nelson Mandela",
+   "Thabo Mbeki",
+   "Steve Biko"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Histoire",
+  "question": "Quel mouvement a principalement lutté contre l'apartheid en Afrique du Sud ?",
+  "options": [
+   "Le Congrès national africain",
+   "L'Alliance démocratique",
+   "Le Mouvement pour la liberté",
+   "L'Organisation de l'unité africaine"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Histoire",
+  "question": "En quelle année la Ve République a-t-elle été fondée en France ?",
+  "options": [
+   "1946",
+   "1954",
+   "1958",
+   "1962"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle planète est la plus proche du Soleil ?",
+  "options": [
+   "Vénus",
+   "Mercure",
+   "Mars",
+   "La Terre"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle planète est connue comme la planète rouge ?",
+  "options": [
+   "Vénus",
+   "Jupiter",
+   "Mars",
+   "Mercure"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel gaz les plantes rejettent-elles pendant la photosynthèse ?",
+  "options": [
+   "Le diazote",
+   "Le dioxygène",
+   "Le dioxyde de carbone",
+   "L'hydrogène"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel est le plus grand mammifère du monde ?",
+  "options": [
+   "L'éléphant d'Afrique",
+   "La baleine bleue",
+   "Le rorqual commun",
+   "Le cachalot"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel organe pompe le sang dans le corps humain ?",
+  "options": [
+   "Les poumons",
+   "Le foie",
+   "Le cœur",
+   "Le cerveau"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Combien d'os compte le corps humain adulte ?",
+  "options": [
+   "186",
+   "206",
+   "226",
+   "246"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle est l'unité de mesure de la force ?",
+  "options": [
+   "Le joule",
+   "Le watt",
+   "Le newton",
+   "Le pascal"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle est la vitesse de la lumière dans le vide, approximativement ?",
+  "options": [
+   "300 000 km/s",
+   "150 000 km/s",
+   "30 000 km/s",
+   "3 000 000 km/s"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel acide est présent dans le vinaigre ?",
+  "options": [
+   "L'acide citrique",
+   "L'acide acétique",
+   "L'acide lactique",
+   "L'acide sulfurique"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle est la formule chimique de l'eau ?",
+  "options": [
+   "CO2",
+   "H2O",
+   "O2",
+   "H2O2"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel est le symbole chimique de l'or ?",
+  "options": [
+   "Ag",
+   "Au",
+   "Fe",
+   "Pb"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel est le symbole chimique du fer ?",
+  "options": [
+   "Fe",
+   "Cu",
+   "Sn",
+   "Pb"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel est le plus grand os du corps humain ?",
+  "options": [
+   "Le tibia",
+   "Le fémur",
+   "L'humérus",
+   "Le bassin"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle partie de l'œil reçoit la lumière ?",
+  "options": [
+   "La cornée",
+   "La rétine",
+   "L'iris",
+   "Le cristallin"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel gaz est nécessaire à la combustion ?",
+  "options": [
+   "Le dioxygène",
+   "Le diazote",
+   "Le dioxyde de carbone",
+   "L'ozone"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle est l'étoile la plus proche de la Terre après le Soleil ?",
+  "options": [
+   "Sirius",
+   "Proxima du Centaure",
+   "Alpha du Centaure",
+   "Barnard"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle planète est connue pour ses anneaux très visibles ?",
+  "options": [
+   "Jupiter",
+   "Uranus",
+   "Saturne",
+   "Neptune"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel est le seul satellite naturel de la Terre ?",
+  "options": [
+   "Phobos",
+   "La Lune",
+   "Titan",
+   "Europe"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel organe produit l'insuline ?",
+  "options": [
+   "Le foie",
+   "La rate",
+   "Le pancréas",
+   "La thyroïde"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle vitamine la peau produit-elle sous l'effet du soleil ?",
+  "options": [
+   "La vitamine A",
+   "La vitamine C",
+   "La vitamine D",
+   "La vitamine B12"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel est le plus grand organe du corps humain ?",
+  "options": [
+   "Le foie",
+   "Les poumons",
+   "La peau",
+   "Le cerveau"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle partie du cerveau gère l'équilibre ?",
+  "options": [
+   "Le cervelet",
+   "Le cortex",
+   "L'hippocampe",
+   "Le tronc cérébral"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel gaz est le plus abundant dans l'atmosphère terrestre ?",
+  "options": [
+   "Le dioxygène",
+   "Le dioxyde de carbone",
+   "Le diazote",
+   "L'ozone"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Dans quelle couche de l'atmosphère se situe la couche d'ozone ?",
+  "options": [
+   "La troposphère",
+   "La stratosphère",
+   "La mésosphère",
+   "L'exosphère"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel instrument mesure la pression atmosphérique ?",
+  "options": [
+   "Le thermomètre",
+   "Le baromètre",
+   "L'hygromètre",
+   "L'anémomètre"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel physicien a formulé les lois du mouvement ?",
+  "options": [
+   "Galilée",
+   "Isaac Newton",
+   "Einstein",
+   "Kepler"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Qui a découvert la pénicilline ?",
+  "options": [
+   "Louis Pasteur",
+   "Alexander Fleming",
+   "Marie Curie",
+   "Robert Koch"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle est la plus petite unité de vie ?",
+  "options": [
+   "L'atome",
+   "La cellule",
+   "Le tissu",
+   "L'organe"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle molécule porte l'information génétique ?",
+  "options": [
+   "L'ARN",
+   "L'ADN",
+   "Le glucose",
+   "L'ATP"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel animal terrestre est le plus rapide ?",
+  "options": [
+   "Le lion",
+   "Le guépard",
+   "L'antilope",
+   "Le cheval"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel est le seul mammifère capable de vol actif ?",
+  "options": [
+   "L'écureuil volant",
+   "La chauve-souris",
+   "Le colugo",
+   "L'ornithorynque"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quels sont les trois états de l'eau ?",
+  "options": [
+   "Solide, liquide, gaz",
+   "Solide, vapeur, glace",
+   "Liquide, glace, vapeur d'eau chaude",
+   "Solide, liquide, plasma"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel métal est liquide à température ambiante ?",
+  "options": [
+   "Le plomb",
+   "Le mercure",
+   "L'aluminium",
+   "L'étain"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle est la valeur approximative de Pi ?",
+  "options": [
+   "2,72",
+   "3,14",
+   "1,62",
+   "4,12"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Lequel de ces nombres est premier ?",
+  "options": [
+   "1",
+   "9",
+   "7",
+   "21"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle est l'unité de base de la longueur dans le système métrique ?",
+  "options": [
+   "Le centimètre",
+   "Le mètre",
+   "Le kilomètre",
+   "Le pouce"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle force retient les objets à la surface de la Terre ?",
+  "options": [
+   "La gravité",
+   "La friction",
+   "L'électricité",
+   "Le magnétisme"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Comment s'appelle le centre de l'atome ?",
+  "options": [
+   "Le nuage",
+   "Le noyau",
+   "L'orbite",
+   "La coque"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelles sont les deux composantes principales du noyau atomique ?",
+  "options": [
+   "Électrons et protons",
+   "Protons et neutrons",
+   "Neutrons et électrons",
+   "Positons et neutrons"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel est le processus par lequel les plantes produisent leur nourriture ?",
+  "options": [
+   "La respiration",
+   "La photosynthèse",
+   "La fermentation",
+   "L'osmose"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quels organes filtrent le sang et produisent l'urine ?",
+  "options": [
+   "Le foie",
+   "Les reins",
+   "Les poumons",
+   "La rate"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle est la plus grande glande du corps humain ?",
+  "options": [
+   "Le pancréas",
+   "Le foie",
+   "La thyroïde",
+   "Les surrénales"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle maladie est causée par un virus qui attaque le système immunitaire ?",
+  "options": [
+   "La grippe",
+   "Le SIDA",
+   "La rougeole",
+   "La tuberculose"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel est le rôle des globules rouges ?",
+  "options": [
+   "Défendre l'organisme",
+   "Transporter l'oxygène",
+   "Coaguler le sang",
+   "Produire des anticorps"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel biome couvre la plus grande surface du globe ?",
+  "options": [
+   "La forêt tropicale",
+   "L'océan",
+   "Le désert",
+   "La toundra"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel animal est un marsupial ?",
+  "options": [
+   "Le dauphin",
+   "Le kangourou",
+   "La chauve-souris",
+   "Le pingouin"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Lequel de ces oiseaux est incapable de voler ?",
+  "options": [
+   "L'autruche",
+   "L'aigle",
+   "Le pingouin",
+   "Le moineau"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel serpent est le plus long du monde ?",
+  "options": [
+   "Le python réticulé",
+   "L'anaconda",
+   "Le cobra royal",
+   "Le mamba"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle est la plus grande espèce de requin ?",
+  "options": [
+   "Le grand requin blanc",
+   "Le requin-baleine",
+   "Le requin-tigre",
+   "Le requin-marteau"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle est la température d'ébullition de l'eau au niveau de la mer ?",
+  "options": [
+   "90 °C",
+   "100 °C",
+   "110 °C",
+   "120 °C"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "À quelle température l'eau se solidifie-t-elle ?",
+  "options": [
+   "0 °C",
+   "10 °C",
+   "-10 °C",
+   "100 °C"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel instrument mesure la température ?",
+  "options": [
+   "Le baromètre",
+   "Le thermomètre",
+   "Le dynamomètre",
+   "Le chronomètre"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle particule possède une charge négative ?",
+  "options": [
+   "Le proton",
+   "Le neutron",
+   "L'électron",
+   "Le positon"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle particule possède une charge positive ?",
+  "options": [
+   "L'électron",
+   "Le proton",
+   "Le neutron",
+   "Le photon"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle charge électrique les neutrons possèdent-ils ?",
+  "options": [
+   "Positive",
+   "Négative",
+   "Neutre",
+   "Variable"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel état de la matière n'a ni forme ni volume définis ?",
+  "options": [
+   "Le solide",
+   "Le liquide",
+   "Le gaz",
+   "Le plasma"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel changement d'état va du gazeux au liquide ?",
+  "options": [
+   "La vaporisation",
+   "La liquéfaction",
+   "La fusion",
+   "La sublimation"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel instrument mesure la masse ?",
+  "options": [
+   "La balance",
+   "Le compteur",
+   "Le chronomètre",
+   "Le voltmètre"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle est l'unité de masse dans le Système international ?",
+  "options": [
+   "Le gramme",
+   "Le kilogramme",
+   "La tonne",
+   "La livre"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel télescope spatial a été lancé en 1990 ?",
+  "options": [
+   "James Webb",
+   "Hubble",
+   "Kepler",
+   "Spitzer"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Comment s'appelle le robot explorateur qui a atterri sur Mars en 2021 ?",
+  "options": [
+   "Curiosity",
+   "Perseverance",
+   "Opportunity",
+   "Sojourner"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle étoile se trouve au centre de notre système solaire ?",
+  "options": [
+   "Sirius",
+   "Proxima du Centaure",
+   "Le Soleil",
+   "Alpha du Centaure"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Dans quelle galaxie se trouve la Terre ?",
+  "options": [
+   "Andromède",
+   "La Voie lactée",
+   "Le Triangle",
+   "M81"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle est la plus grande planète du système solaire ?",
+  "options": [
+   "Saturne",
+   "Jupiter",
+   "Neptune",
+   "La Terre"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle est la planète la plus chaude du système solaire ?",
+  "options": [
+   "Mercure",
+   "Vénus",
+   "Mars",
+   "Jupiter"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle planète tourne quasiment sur le côté ?",
+  "options": [
+   "Neptune",
+   "Uranus",
+   "Saturne",
+   "Vénus"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Combien de planètes compte le système solaire ?",
+  "options": [
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Entre Mars et Jupiter se trouve quelle ceinture ?",
+  "options": [
+   "La ceinture de Kuiper",
+   "La ceinture d'astéroïdes",
+   "La ceinture d'Oort",
+   "La ceinture de Van Allen"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Qu'est-ce qu'une année-lumière mesure ?",
+  "options": [
+   "Un temps",
+   "Une distance",
+   "Une vitesse",
+   "Une luminosité"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Comment s'appelle la vitesse minimale pour échapper à la gravité terrestre ?",
+  "options": [
+   "La vitesse critique",
+   "La vitesse de libération",
+   "La vitesse orbitale",
+   "La vitesse terminale"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Qui est l'auteur des lois du mouvement planétaire ?",
+  "options": [
+   "Galilée",
+   "Kepler",
+   "Newton",
+   "Copernic"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Galilée a été le premier à observer le ciel avec quoi ?",
+  "options": [
+   "Une lunette astronomique",
+   "Un télescope spatial",
+   "Un microscope",
+   "Un sextant"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle est la durée de la revolution de la Terre autour du Soleil ?",
+  "options": [
+   "Environ 30 jours",
+   "Environ 365 jours",
+   "Environ 24 heures",
+   "Environ 28 jours"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle est la durée de la rotation de la Terre sur elle-même ?",
+  "options": [
+   "Environ 12 heures",
+   "Environ 24 heures",
+   "Environ 48 heures",
+   "Environ 7 jours"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "La Lune met environ combien de temps à faire le tour de la Terre ?",
+  "options": [
+   "7 jours",
+   "27,3 jours",
+   "90 jours",
+   "365 jours"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel astre gravitationnel provoque principalement les marées ?",
+  "options": [
+   "La Lune",
+   "Le Soleil",
+   "Mars",
+   "Les astéroïdes"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel biome est le plus riche en biodiversité ?",
+  "options": [
+   "La forêt tropicale",
+   "Le désert",
+   "La toundra",
+   "La steppe"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle est la principale source d'énergie des écosystèmes terrestres ?",
+  "options": [
+   "Le vent",
+   "Le Soleil",
+   "La géothermie",
+   "Les marées"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "La fermentation alcoolique produit quel gaz ?",
+  "options": [
+   "Le dioxygène",
+   "Le dioxyde de carbone",
+   "Le méthane",
+   "Le diazote"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle bactérie est utilisée pour fabriquer le yaourt ?",
+  "options": [
+   "Escherichia coli",
+   "Lactobacillus",
+   "Salmonella",
+   "Streptococcus"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "La pénicilline est issue de quel organisme ?",
+  "options": [
+   "Une bactérie",
+   "Un champignon",
+   "Une algue",
+   "Un virus"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle science étudie les fossiles ?",
+  "options": [
+   "L'archéologie",
+   "La paléontologie",
+   "La géologie",
+   "La biologie"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle science étudie les astres ?",
+  "options": [
+   "L'astronomie",
+   "L'astrologie",
+   "La météorologie",
+   "La géophysique"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle science étudie la Terre et ses roches ?",
+  "options": [
+   "L'astronomie",
+   "La géologie",
+   "La biologie",
+   "La chimie"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle science étudie le climat ?",
+  "options": [
+   "La météorologie",
+   "La climatologie",
+   "La volcanologie",
+   "L'océanographie"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel instrument observe les cellules ?",
+  "options": [
+   "La loupe",
+   "Le microscope",
+   "Le télescope",
+   "Le spectromètre"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quel gaz expire-t-on en plus grande quantité que celle que l'on inspire ?",
+  "options": [
+   "Le dioxygène",
+   "Le dioxyde de carbone",
+   "Le diazote",
+   "L'ozone"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelles structures des poumons permettent les échanges de gaz ?",
+  "options": [
+   "Les bronches",
+   "Les alvéoles",
+   "La trachée",
+   "Le diaphragme"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sciences et nature",
+  "question": "Quelle est l'unité de température dans le Système international ?",
+  "options": [
+   "Le degré Celsius",
+   "Le degré Fahrenheit",
+   "Le kelvin",
+   "Le joule"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a peint La Joconde ?",
+  "options": [
+   "Michel-Ange",
+   "Léonard de Vinci",
+   "Raphaël",
+   "Donatello"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a peint La Nuit étoilée ?",
+  "options": [
+   "Monet",
+   "Cézanne",
+   "Van Gogh",
+   "Gauguin"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quel sculpteur a réalisé Le David ?",
+  "options": [
+   "Michel-Ange",
+   "Rodin",
+   "Bernin",
+   "Cellini"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Roméo et Juliette ?",
+  "options": [
+   "Molière",
+   "Corneille",
+   "Shakespeare",
+   "Goethe"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Les Contemplations ?",
+  "options": [
+   "Victor Hugo",
+   "Lamartine",
+   "Musset",
+   "Baudelaire"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Le Bossu ?",
+  "options": [
+   "Paul Féval",
+   "Alexandre Dumas",
+   "Eugène Sue",
+   "Gautier"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Madame Bovary ?",
+  "options": [
+   "Zola",
+   "Maupassant",
+   "Flaubert",
+   "Balzac"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Thérèse Raquin ?",
+  "options": [
+   "Émile Zola",
+   "Guy de Maupassant",
+   "Flaubert",
+   "Stendhal"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Le Petit Prince ?",
+  "options": [
+   "Jules Verne",
+   "Antoine de Saint-Exupéry",
+   "Jean Giono",
+   "Colette"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Les Fleurs du mal ?",
+  "options": [
+   "Rimbaud",
+   "Verlaine",
+   "Baudelaire",
+   "Hugo"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Voyage au bout de la nuit ?",
+  "options": [
+   "Sartre",
+   "Louis-Ferdinand Céline",
+   "Camus",
+   "Green"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit L'Étranger ?",
+  "options": [
+   "Camus",
+   "Sartre",
+   "Beauvoir",
+   "Proust"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quelle œuvre d'Albert Camus décrit une épidémie de peste à Oran ?",
+  "options": [
+   "L'Étranger",
+   "La Peste",
+   "Caligula",
+   "Le Mythe de Sisyphe"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quel roman de Victor Hugo se déroule à Paris au XVe siècle ?",
+  "options": [
+   "Les Misérables",
+   "Notre-Dame de Paris",
+   "Quatre-vingt-treize",
+   "Bug-Jargal"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Germinal ?",
+  "options": [
+   "Zola",
+   "Maupassant",
+   "Hugo",
+   "Dumas"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Les Trois Mousquetaires ?",
+  "options": [
+   "Victor Hugo",
+   "Alexandre Dumas",
+   "Eugène Sue",
+   "Gautier"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Le Rouge et le Noir ?",
+  "options": [
+   "Balzac",
+   "Stendhal",
+   "Hugo",
+   "Zola"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit La Peau de chagrin ?",
+  "options": [
+   "Flaubert",
+   "Balzac",
+   "Zola",
+   "Stendhal"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Bel-Ami ?",
+  "options": [
+   "Flaubert",
+   "Zola",
+   "Maupassant",
+   "Balzac"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a réalisé Titanic en 1997 ?",
+  "options": [
+   "Steven Spielberg",
+   "James Cameron",
+   "Ridley Scott",
+   "George Lucas"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a réalisé Inception ?",
+  "options": [
+   "Christopher Nolan",
+   "Denis Villeneuve",
+   "David Fincher",
+   "Spike Jonze"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quel film de 1939 avec Clark Gable et Vivien Leigh a remporté huit Oscars ?",
+  "options": [
+   "Autant en emporte le vent",
+   "Casablanca",
+   "La La Land",
+   "Titanic"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a joué le rôle titre de Forrest Gump ?",
+  "options": [
+   "Tom Cruise",
+   "Tom Hanks",
+   "Robin Williams",
+   "Kevin Costner"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quel film d'animation Pixar raconte les aventures d'un jouet cow-boy ?",
+  "options": [
+   "Le Monde de Nemo",
+   "Toy Story",
+   "Vice-Versa",
+   "Coco"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a réalisé Le Parrain ?",
+  "options": [
+   "Martin Scorsese",
+   "Francis Ford Coppola",
+   "Sergio Leone",
+   "Brian De Palma"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a composé la musique du Roi Lion ?",
+  "options": [
+   "John Williams",
+   "Hans Zimmer",
+   "James Horner",
+   "Ennio Morricone"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quel acteur a incarné Indiana Jones ?",
+  "options": [
+   "Harrison Ford",
+   "Mel Gibson",
+   "Tom Selleck",
+   "Kurt Russell"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quelle actrice a joué aux côtés de Leonardo DiCaprio dans Titanic ?",
+  "options": [
+   "Nicole Kidman",
+   "Kate Winslet",
+   "Charlize Theron",
+   "Sandra Bullock"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a réalisé La La Land ?",
+  "options": [
+   "Damien Chazelle",
+   "Whit Stillman",
+   "Joseph Kosinski",
+   "Yorgos Lanthimos"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quel film d'Alfred Hitchcock met en scène des oiseaux qui attaquent les humains ?",
+  "options": [
+   "Psychose",
+   "Les Oiseaux",
+   "Sueurs froides",
+   "La Fenêtre sur cour"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a réalisé Psychose ?",
+  "options": [
+   "Orson Welles",
+   "Alfred Hitchcock",
+   "Stanley Kubrick",
+   "John Carpenter"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quel film d'Orson Welles de 1941 est souvent cité comme le meilleur film de tous les temps ?",
+  "options": [
+   "Citizen Kane",
+   "La Splendeur des Amberson",
+   "Touch of Evil",
+   "Le Troisième Homme"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a réalisé Les Dents de la mer ?",
+  "options": [
+   "George Lucas",
+   "Steven Spielberg",
+   "James Cameron",
+   "Ridley Scott"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quel film de Spielberg raconte l'amitié d'un enfant avec un extraterrestre ?",
+  "options": [
+   "E.T. l'extra-terrestre",
+   "Close Encounters",
+   "Hook",
+   "Jurassic Park"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a réalisé Parasite, Palme d'or à Cannes en 2019 ?",
+  "options": [
+   "Park Chan-wook",
+   "Bong Joon-ho",
+   "Lee Chang-dong",
+   "Kim Ki-duk"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a réalisé Le Fabuleux Destin d'Amélie Poulain ?",
+  "options": [
+   "Luc Besson",
+   "Jean-Pierre Jeunet",
+   "Mathieu Kassovitz",
+   "Cédric Klapisch"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a incarné le rôle titre de Cyrano de Bergerac au cinéma en 1990 ?",
+  "options": [
+   "Gérard Depardieu",
+   "Daniel Auteuil",
+   "Jean-Paul Belmondo",
+   "Patrick Bruel"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quelle actrice a joué le rôle d'Amélie Poulain ?",
+  "options": [
+   "Marion Cotillard",
+   "Audrey Tautou",
+   "Léa Seydoux",
+   "Isabelle Adjani"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quel dessinateur a créé Astérix avec René Goscinny ?",
+  "options": [
+   "Albert Uderzo",
+   "Morris",
+   "Peyo",
+   "Franquin"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a créé les aventures de Tintin ?",
+  "options": [
+   "Hergé",
+   "Uderzo",
+   "Peyo",
+   "Jacobs"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a créé Lucky Luke ?",
+  "options": [
+   "Franquin",
+   "Morris",
+   "Roba",
+   "Uderzo"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a créé les Schtroumpfs ?",
+  "options": [
+   "Peyo",
+   "Franquin",
+   "Morris",
+   "Roba"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a créé Gaston Lagaffe ?",
+  "options": [
+   "Peyo",
+   "Franquin",
+   "Morris",
+   "Roba"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a créé Blake et Mortimer ?",
+  "options": [
+   "Hergé",
+   "Edgar P. Jacobs",
+   "Franquin",
+   "Uderzo"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a créé Boule et Bill ?",
+  "options": [
+   "Roba",
+   "Franquin",
+   "Peyo",
+   "Morris"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quel roman de Jules Verne raconte la recherche du capitaine Grant ?",
+  "options": [
+   "Le Tour du monde en quatre-vingts jours",
+   "Les Enfants du capitaine Grant",
+   "Vingt Mille Lieues sous les mers",
+   "Le Château des Carpathes"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Vingt Mille Lieues sous les mers ?",
+  "options": [
+   "Jules Verne",
+   "H. G. Wells",
+   "Alexandre Dumas",
+   "Émile Zola"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Le Livre de la jungle ?",
+  "options": [
+   "Rudyard Kipling",
+   "Robert Louis Stevenson",
+   "Oscar Wilde",
+   "Charles Dickens"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Alice au pays des merveilles ?",
+  "options": [
+   "Lewis Carroll",
+   "J. M. Barrie",
+   "Roald Dahl",
+   "A. A. Milne"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Harry Potter ?",
+  "options": [
+   "J. R. R. Tolkien",
+   "J. K. Rowling",
+   "George R. R. Martin",
+   "Suzanne Collins"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Le Seigneur des anneaux ?",
+  "options": [
+   "J. K. Rowling",
+   "J. R. R. Tolkien",
+   "C. S. Lewis",
+   "Frank Herbert"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Dune ?",
+  "options": [
+   "Frank Herbert",
+   "Isaac Asimov",
+   "Arthur C. Clarke",
+   "Philip K. Dick"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit la saga Chanson de glace et de feu ?",
+  "options": [
+   "George R. R. Martin",
+   "Brandon Sanderson",
+   "Robert Jordan",
+   "Terry Pratchett"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui est attribué comme auteur de L'Odyssée ?",
+  "options": [
+   "Homère",
+   "Hésiode",
+   "Esope",
+   "Pindare"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quelle œuvre antique raconte la guerre de Troie ?",
+  "options": [
+   "L'Odyssée",
+   "L'Iliade",
+   "L'Énéide",
+   "Les Métamorphoses"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Antigone ?",
+  "options": [
+   "Eschyle",
+   "Sophocle",
+   "Euripide",
+   "Aristophane"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Médée ?",
+  "options": [
+   "Sophocle",
+   "Euripide",
+   "Eschyle",
+   "Plaute"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quelle pièce de Molière raconte l'histoire d'un avare ?",
+  "options": [
+   "L'Avare",
+   "Tartuffe",
+   "Le Misanthrope",
+   "Le Bourgeois gentilhomme"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quelle pièce de Molière met en scène un faux devot ?",
+  "options": [
+   "Tartuffe",
+   "L'Avare",
+   "Dom Juan",
+   "Le Misanthrope"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Le Cid ?",
+  "options": [
+   "Racine",
+   "Corneille",
+   "Molière",
+   "Rotrou"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Phèdre ?",
+  "options": [
+   "Corneille",
+   "Racine",
+   "Crébillon",
+   "Voltaire"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quelle tragédie de Racine se déroule à Rome ?",
+  "options": [
+   "Phèdre",
+   "Britannicus",
+   "Iphigénie",
+   "Bérénice"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit Le Chef-d'œuvre inconnu ?",
+  "options": [
+   "Balzac",
+   "Zola",
+   "Flaubert",
+   "Hugo"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a peint La Liberté guidant le peuple ?",
+  "options": [
+   "David",
+   "Delacroix",
+   "Géricault",
+   "Ingres"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a peint les Nymphéas ?",
+  "options": [
+   "Monet",
+   "Renoir",
+   "Degas",
+   "Sisley"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a peint L'Origine du monde ?",
+  "options": [
+   "Courbet",
+   "Manet",
+   "Millet",
+   "Redon"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quel sculpteur a réalisé Le Baiser ?",
+  "options": [
+   "Rodin",
+   "Bourdelle",
+   "Maillol",
+   "Bernin"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a peint Guernica ?",
+  "options": [
+   "Dalí",
+   "Miró",
+   "Picasso",
+   "Gris"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quel mouvement artistique Picasso a-t-il cofondé avec Braque ?",
+  "options": [
+   "Le surréalisme",
+   "Le cubisme",
+   "L'impressionnisme",
+   "Le fauvisme"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a peint La Jeune Fille à la perle ?",
+  "options": [
+   "Rembrandt",
+   "Vermeer",
+   "Hals",
+   "Steen"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a peint Le Déjeuner sur l'herbe ?",
+  "options": [
+   "Monet",
+   "Manet",
+   "Cézanne",
+   "Degas"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quel musée parisien abrite La Joconde ?",
+  "options": [
+   "Le musée d'Orsay",
+   "Le Centre Pompidou",
+   "Le Louvre",
+   "Le musée Rodin"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quelle œuvre de Léonard de Vinci représente un homme aux proportions parfaites ?",
+  "options": [
+   "La Vierge aux rochers",
+   "L'Homme de Vitruve",
+   "La Cène",
+   "L'Annonciation"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a composé l'opéra La Flûte enchantée ?",
+  "options": [
+   "Mozart",
+   "Haydn",
+   "Beethoven",
+   "Schubert"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a composé Les Quatre Saisons ?",
+  "options": [
+   "Bach",
+   "Vivaldi",
+   "Handel",
+   "Telemann"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a composé la Symphonie nº 9 ?",
+  "options": [
+   "Mozart",
+   "Beethoven",
+   "Brahms",
+   "Schumann"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a composé l'opéra La Bohème ?",
+  "options": [
+   "Verdi",
+   "Puccini",
+   "Donizetti",
+   "Rossini"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a composé l'opéra Carmen ?",
+  "options": [
+   "Gounod",
+   "Offenbach",
+   "Bizet",
+   "Massenet"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a composé Le Sacre du printemps ?",
+  "options": [
+   "Debussy",
+   "Ravel",
+   "Stravinsky",
+   "Satie"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a composé Boléro ?",
+  "options": [
+   "Debussy",
+   "Ravel",
+   "Fauré",
+   "Saint-Saëns"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a composé Also sprach Zarathustra ?",
+  "options": [
+   "Mahler",
+   "Richard Strauss",
+   "Wagner",
+   "Bruckner"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Le violon, l'alto et le violoncelle appartiennent à quelle famille d'instruments ?",
+  "options": [
+   "Les instruments à vent",
+   "Les instruments à cordes frottées",
+   "Les percussions",
+   "Les claviers"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Nabucco est un opéra de quel compositeur ?",
+  "options": [
+   "Verdi",
+   "Puccini",
+   "Rossini",
+   "Bellini"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a composé L'Anneau du Nibelung ?",
+  "options": [
+   "Verdi",
+   "Wagner",
+   "Richard Strauss",
+   "Humperdinck"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quel compositeur a écrit le Concerto pour piano nº 5 surnommé L'Empereur ?",
+  "options": [
+   "Mozart",
+   "Chopin",
+   "Beethoven",
+   "Liszt"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quelle note suit le la dans la gamme ?",
+  "options": [
+   "Sol",
+   "Si",
+   "Do",
+   "Fa"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Combien de notes compte la gamme diatonique majeure ?",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "12"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Quel terme de tempo signifie rapidement ?",
+  "options": [
+   "Adagio",
+   "Allegro",
+   "Largo",
+   "Grazioso"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Qui a écrit l'opéra Les Contes d'Hoffmann ?",
+  "options": [
+   "Gounod",
+   "Offenbach",
+   "Massenet",
+   "Saint-Saëns"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Arts, cinéma et littérature",
+  "question": "Combien de touches compte un piano standard ?",
+  "options": [
+   "76",
+   "88",
+   "92",
+   "104"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel sport se pratique avec une raquette et une balle jaune ?",
+  "options": [
+   "Le squash",
+   "Le tennis",
+   "Le badminton",
+   "Le ping-pong"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Combien de joueurs d'une équipe de football sont sur le terrain ?",
+  "options": [
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Tous les combien d'années a lieu la Coupe du monde de football ?",
+  "options": [
+   "2 ans",
+   "3 ans",
+   "4 ans",
+   "5 ans"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel pays a remporté la première Coupe du monde de football en 1930 ?",
+  "options": [
+   "Le Brésil",
+   "L'Uruguay",
+   "L'Argentine",
+   "L'Italie"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quelle nation détient le record de Coupes du monde de football remportées ?",
+  "options": [
+   "L'Allemagne",
+   "L'Argentine",
+   "L'Italie",
+   "Le Brésil"
+  ],
+  "reponse": 3
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Combien de points rapporte un essai au rugby ?",
+  "options": [
+   "3 points",
+   "4 points",
+   "5 points",
+   "7 points"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Combien de joueurs une équipe de basket-ball aligne-t-elle sur le terrain ?",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Dans quel pays le basketball a-t-il été inventé ?",
+  "options": [
+   "Au Canada",
+   "Aux États-Unis",
+   "En Chine",
+   "En France"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quelle ville a accueilli les Jeux olympiques d'été de 2024 ?",
+  "options": [
+   "Tokyo",
+   "Paris",
+   "Londres",
+   "Los Angeles"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Que représentent les cinq anneaux olympiques ?",
+  "options": [
+   "Les cinq continents",
+   "Les cinq couleurs",
+   "Les cinq valeurs",
+   "Les cinq sports"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quelle est la distance officielle d'un marathon ?",
+  "options": [
+   "40,000 km",
+   "42,195 km",
+   "45,000 km",
+   "26,2 km"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Dans quel sport utilise-t-on un palet ?",
+  "options": [
+   "Le hockey sur gazon",
+   "Le hockey sur glace",
+   "Le curling",
+   "Le baseball"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel sport se joue avec un filet et des volants ?",
+  "options": [
+   "Le tennis",
+   "Le badminton",
+   "Le volley-ball",
+   "Le squash"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quelle star argentine a conduit son pays à la Coupe du monde 2022 ?",
+  "options": [
+   "Diego Maradona",
+   "Lionel Messi",
+   "Sergio Agüero",
+   "Ángel Di María"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel pays a remporté la Coupe du monde de rugby 2023 ?",
+  "options": [
+   "La Nouvelle-Zélande",
+   "L'Afrique du Sud",
+   "L'Angleterre",
+   "L'Irlande"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel sprinteur jamaïcain détient le record du monde du 100 m ?",
+  "options": [
+   "Usain Bolt",
+   "Yohan Blake",
+   "Asafa Powell",
+   "Donovan Bailey"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quelle discipline olympique associe natation, cyclisme et course à pied ?",
+  "options": [
+   "Le biathlon",
+   "Le triathlon",
+   "Le pentathlon",
+   "L'aviron"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Sur quelle surface se joue le tournoi de Roland-Garros ?",
+  "options": [
+   "Le gazon",
+   "La terre battue",
+   "Le dur",
+   "Le tapis"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Lequel de ces sports se pratique avec une crosse ?",
+  "options": [
+   "Le hockey sur gazon",
+   "Le tennis",
+   "Le volley-ball",
+   "La gymnastique"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel pays a remporté la première Coupe du monde de rugby en 1987 ?",
+  "options": [
+   "L'Australie",
+   "La Nouvelle-Zélande",
+   "L'Afrique du Sud",
+   "La France"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel club a remporté la Ligue des champions de football en 2023 ?",
+  "options": [
+   "Le Manchester City",
+   "Le Real Madrid",
+   "Le Bayern Munich",
+   "Le Paris Saint-Germain"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Qui est le pilote allemand sept fois champion du monde de Formule 1 ?",
+  "options": [
+   "Sebastian Vettel",
+   "Michael Schumacher",
+   "Nico Rosberg",
+   "Ralf Schumacher"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quelle discipline olympique d'hiver consiste à glisser allongé sur une luge ?",
+  "options": [
+   "Le saut à ski",
+   "Le luge",
+   "Le biathlon",
+   "Le curling"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quelle discipline olympique se pratique avec un arc ?",
+  "options": [
+   "Le tir sportif",
+   "Le tir à l'arc",
+   "L'escrime",
+   "Le pentathlon"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quelle ville a accueilli les Jeux olympiques d'hiver de 2022 ?",
+  "options": [
+   "Sotchi",
+   "Pékin",
+   "Pyeongchang",
+   "Turin"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel nageur américain détient le record de médailles olympiques ?",
+  "options": [
+   "Mark Spitz",
+   "Michael Phelps",
+   "Ryan Lochte",
+   "Katie Ledecky"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quelle ligue de basket-ball est la plus prestigieuse au monde ?",
+  "options": [
+   "L'Euroligue",
+   "La NBA",
+   "La LNB",
+   "La CBA"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel joueur de basket-ball est surnommé His Airness ?",
+  "options": [
+   "Magic Johnson",
+   "Michael Jordan",
+   "Kareem Abdul-Jabbar",
+   "Shaquille O'Neal"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel sport provençal se joue avec des boules ?",
+  "options": [
+   "La pétanque",
+   "La pelote",
+   "Le jeu de paume",
+   "La course landaise"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Combien de cartes compte un jeu de cartes français sans les jokers ?",
+  "options": [
+   "48",
+   "52",
+   "54",
+   "56"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Aux échecs, quelle pièce se déplace en forme de L ?",
+  "options": [
+   "Le fou",
+   "Le cavalier",
+   "La tour",
+   "La dame"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel jeu de stratégie se joue avec des pierres noires et blanches sur un quadrillage ?",
+  "options": [
+   "Les dames",
+   "Le Go",
+   "Les échecs",
+   "Le reversi"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel jeu traditionnel se joue avec un plateau de cases, un dé et des pions ?",
+  "options": [
+   "Le jeu de l'oie",
+   "Le morpion",
+   "Les dames",
+   "Le memory"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "À la belote, quelle carte domine toutes les autres quand un atout est désigné ?",
+  "options": [
+   "L'as",
+   "Le roi",
+   "Le valet",
+   "Le neuf"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel sport de combat se pratique avec des gants ?",
+  "options": [
+   "La boxe",
+   "Le karaté",
+   "Le judo",
+   "La lutte"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel art martial japonais signifie la voie de la souplesse ?",
+  "options": [
+   "Le karaté",
+   "Le judo",
+   "Le kendo",
+   "Le aikido"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel art martial coréen est connu pour ses coups de pied ?",
+  "options": [
+   "Le taekwondo",
+   "Le hapkido",
+   "Le ssium",
+   "Le tangsudo"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "En quel pays s'est déroulée la Coupe du monde de football 1998 ?",
+  "options": [
+   "Le Brésil",
+   "La France",
+   "L'Allemagne",
+   "L'Afrique du Sud"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel pays a remporté la Coupe du monde de football 2022 ?",
+  "options": [
+   "La France",
+   "La Croatie",
+   "L'Argentine",
+   "Le Brésil"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel pays a organisé la Coupe du monde de rugby 2015 ?",
+  "options": [
+   "L'Australie",
+   "L'Angleterre",
+   "Le pays de Galles",
+   "L'Écosse"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Combien de mètres compte une piste d'athlétisme standard ?",
+  "options": [
+   "200 mètres",
+   "300 mètres",
+   "400 mètres",
+   "500 mètres"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quelle discipline d'athlétisme consiste à franchir une barre avec une perche ?",
+  "options": [
+   "Le saut en longueur",
+   "Le saut à la perche",
+   "Le triple saut",
+   "Le saut en hauteur"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quelle discipline se pratique sur une table avec une petite balle ?",
+  "options": [
+   "Le tennis",
+   "Le tennis de table",
+   "Le badminton",
+   "Le squash"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Dans quel pays le tennis de table a-t-il été inventé ?",
+  "options": [
+   "En Suède",
+   "En Angleterre",
+   "En Chine",
+   "Au Japon"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel jeu vidéo Nintendo met en scène un plombier moustachu ?",
+  "options": [
+   "Zelda",
+   "Super Mario",
+   "Metroid",
+   "Donkey Kong"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quelle console Nintendo a été lancée en 2017 ?",
+  "options": [
+   "La Wii U",
+   "La Nintendo Switch",
+   "La Nintendo 64",
+   "La GameCube"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel studio a créé Minecraft ?",
+  "options": [
+   "Valve",
+   "Mojang",
+   "Rockstar",
+   "Epic Games"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Dans quel jeu de société construit-on des routes et des colonies ?",
+  "options": [
+   "Monopoly",
+   "Les Colons de Catane",
+   "Carcassonne",
+   "Risk"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel sport de glisse d'hiver se pratique debout sur une planche ?",
+  "options": [
+   "Le ski",
+   "Le snowboard",
+   "La luge",
+   "Le ski de fond"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quelle discipline olympique d'hiver se pratique avec des skis et des bâtons ?",
+  "options": [
+   "Le ski alpin",
+   "Le ski de fond",
+   "Le saut à ski",
+   "Le combiné nordique"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel tennisman espagnol est surnommé le Roi de la terre battue ?",
+  "options": [
+   "Rafael Nadal",
+   "Carlos Alcaraz",
+   "Felipe López",
+   "David Ferrer"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel tennisman suisse a remporté de nombreux tournois du Grand Chelem ?",
+  "options": [
+   "Stan Wawrinka",
+   "Roger Federer",
+   "Marc Rosset",
+   "Henri Laaksonen"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Dans quelle ville française se déroule le tournoi de Roland-Garros ?",
+  "options": [
+   "Marseille",
+   "Lyon",
+   "Paris",
+   "Nice"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel sport collectif se joue avec un ballon ovale ?",
+  "options": [
+   "Le football",
+   "Le rugby",
+   "Le hockey",
+   "Le water-polo"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel poste au football consiste à empêcher les buts ?",
+  "options": [
+   "Le gardien de but",
+   "Le libéro",
+   "Le milieu défensif",
+   "Le capitaine"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Le concave complet équestre associe dressage, cross et quelle épreuve ?",
+  "options": [
+   "Le saut d'obstacles",
+   "Le dressage en main",
+   "L'attelage",
+   "Le polo"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quelle course cycliste française de trois semaines est la plus célèbre ?",
+  "options": [
+   "Le Tour de France",
+   "Le Critérium du Dauphiné",
+   "Paris-Nice",
+   "La Vuelta"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quel cycliste français a remporté cinq Tours de France ?",
+  "options": [
+   "Bernard Hinault",
+   "Jacques Anquetil",
+   "Louison Bobet",
+   "Laurent Fignon"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Quelle veste porte le leader du Tour de France ?",
+  "options": [
+   "Le maillot vert",
+   "Le maillot jaune",
+   "Le maillot à pois",
+   "Le maillot blanc"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Sport et loisirs",
+  "question": "Dans quel pays le volley-ball a-t-il été inventé ?",
+  "options": [
+   "Aux États-Unis",
+   "En Canada",
+   "En France",
+   "En URSS"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle légumineuse est la base du houmous ?",
+  "options": [
+   "Les lentilles",
+   "Les pois chiches",
+   "Les haricots blancs",
+   "Les fèves"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle épice donne sa couleur au curry ?",
+  "options": [
+   "Le curcuma",
+   "Le paprika",
+   "Le cumin",
+   "Le safran"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Le Roquefort est fabriqué avec quel lait ?",
+  "options": [
+   "Le lait de vache",
+   "Le lait de chèvre",
+   "Le lait de brebis",
+   "Le lait de jument"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Lequel de ces cépages est utilisé en Bordeaux ?",
+  "options": [
+   "Merlot",
+   "Nebbiolo",
+   "Tempranillo",
+   "Touriga"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle boisson est obtenue par fermentation du raisin ?",
+  "options": [
+   "La bière",
+   "Le vin",
+   "Le cidre",
+   "L'hydromel"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Dans quel pays le sushi est-il né ?",
+  "options": [
+   "La Chine",
+   "La Corée",
+   "Le Japon",
+   "La Thaïlande"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Lequel de ces fromages est italien ?",
+  "options": [
+   "Le Roquefort",
+   "La mozzarella",
+   "Le Comté",
+   "Le Brie"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Le safran est une épice obtenue à partir de quelle fleur ?",
+  "options": [
+   "Le crocus",
+   "La rose",
+   "La lavande",
+   "L'iris"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle spécialité française est un dessert à base de crème et de sucre caramélisé ?",
+  "options": [
+   "La crème brûlée",
+   "Le clafoutis",
+   "La tarte Tatin",
+   "Le riz au lait"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Dans quel pays la pizza est-elle née ?",
+  "options": [
+   "La France",
+   "L'Italie",
+   "La Grèce",
+   "L'Espagne"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel légume est la base du gaspacho ?",
+  "options": [
+   "Le poivron",
+   "La tomate",
+   "Le concombre",
+   "L'oignon"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "La bière est brassée à partir de quelle céréale ?",
+  "options": [
+   "Le blé",
+   "L'orge",
+   "Le seigle",
+   "Le maïs"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "La cannelle est obtenue à partir de quoi ?",
+  "options": [
+   "Des feuilles",
+   "L'écorce d'arbres tropicaux",
+   "Des racines",
+   "Des graines"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel fruit est la base du guacamole ?",
+  "options": [
+   "La mangue",
+   "L'avocat",
+   "Le citron",
+   "La papaye"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Dans quelle cuisine nationale le kimchi est-il à l'honneur ?",
+  "options": [
+   "La japonaise",
+   "La coréenne",
+   "La chinoise",
+   "La vietnamienne"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Le thé est préparé à partir des feuilles de quel arbuste ?",
+  "options": [
+   "Le caféier",
+   "Le théier",
+   "Le maté",
+   "Le cacaoyer"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Le caféier est originaire de quelle région ?",
+  "options": [
+   "Du Brésil",
+   "D'Éthiopie",
+   "De Colombie",
+   "Du Yémen"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle spécialité suisse est un mélange de fromages fondus ?",
+  "options": [
+   "La raclette",
+   "La fondue",
+   "Le rösti",
+   "Les crozets"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Le nori est une algue utilisée dans quelle cuisine ?",
+  "options": [
+   "La cuisine japonaise",
+   "La cuisine coréenne",
+   "La cuisine indienne",
+   "La cuisine mexicaine"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "La sauce soja est obtenue à partir de quoi ?",
+  "options": [
+   "Du soja fermenté",
+   "Du riz gluant",
+   "Des algues",
+   "Du sésame"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Lequel de ces épices entre dans la composition du chai masala ?",
+  "options": [
+   "La cardamome",
+   "Le cumin",
+   "Le paprika",
+   "Le safran"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle pâtisserie orientale est faite de pâte et de miel ?",
+  "options": [
+   "Le baklava",
+   "Le kanafeh",
+   "Le loukoum",
+   "Le halva"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle boisson alcoolisée mexicaine est distillée à partir d'agave ?",
+  "options": [
+   "Le mezcal",
+   "La téquila",
+   "Le pulque",
+   "Le rhum"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle herbe aromatique est à la base du pesto ?",
+  "options": [
+   "Le persil",
+   "Le basilic",
+   "La menthe",
+   "L'origan"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Le vinaigre balsamique traditionnel est produit dans quelle ville italienne ?",
+  "options": [
+   "Modène",
+   "Naples",
+   "Florence",
+   "Ravenne"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Le cognac est produit dans quelle région française ?",
+  "options": [
+   "La Charente",
+   "La Bourgogne",
+   "L'Alsace",
+   "La Provence"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel champignon est surnommé le diamant de la gastronomie ?",
+  "options": [
+   "Le cèpe",
+   "La truffe",
+   "Le morille",
+   "Le champignon de Paris"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Le prosciutto est quel type de charcuterie ?",
+  "options": [
+   "Une saucisse",
+   "Du jambon cru séché",
+   "Des rillettes",
+   "Du pâté"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Le curaçao est une boisson parfumée à quel agrume ?",
+  "options": [
+   "Au citron",
+   "À l'orange",
+   "Au pamplemousse",
+   "Au kumquat"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "La vanille est issue de quelle famille de plantes ?",
+  "options": [
+   "Les orchidacées",
+   "Les liliacées",
+   "Les rosacées",
+   "Les fabacées"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle langue est la plus parlée au monde comme langue maternelle ?",
+  "options": [
+   "L'anglais",
+   "Le mandarin",
+   "L'espagnol",
+   "L'hindi"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Combien d'États membres compte l'Union européenne ?",
+  "options": [
+   "24",
+   "27",
+   "28",
+   "30"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel organisme des Nations unies œuvre pour l'enfance ?",
+  "options": [
+   "L'UNESCO",
+   "L'UNICEF",
+   "L'OMS",
+   "Le HCR"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel prix international récompense les œuvres littéraires ?",
+  "options": [
+   "Le prix Goncourt",
+   "Le prix Nobel de littérature",
+   "Le prix Booker",
+   "Le prix Femina"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel écrivain français a refusé le prix Nobel de littérature ?",
+  "options": [
+   "Albert Camus",
+   "Jean-Paul Sartre",
+   "André Gide",
+   "Romain Rolland"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle ville est le principal siège institutionnel de l'Union européenne ?",
+  "options": [
+   "Strasbourg",
+   "Bruxelles",
+   "Luxembourg",
+   "Francfort"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle organisation de l'ONU protège le patrimoine mondial ?",
+  "options": [
+   "L'UNESCO",
+   "L'UNICEF",
+   "L'OMS",
+   "La FAO"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Que signifie l'acronyme ONU ?",
+  "options": [
+   "Organisation des Nations unies",
+   "Union des nations unies",
+   "Organisation mondiale unie",
+   "Union mondiale des nations"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Lequel de ces pays n'est pas membre de l'Union européenne ?",
+  "options": [
+   "La Pologne",
+   "Le Royaume-Uni",
+   "La Hongrie",
+   "La Roumanie"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle institution financière internationale a son siège à Washington ?",
+  "options": [
+   "Le FMI",
+   "La Banque mondiale",
+   "La BRI",
+   "La CEDH"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel accord international vise à limiter le réchauffement climatique ?",
+  "options": [
+   "L'accord de Paris",
+   "Le protocole de Kyoto",
+   "Le traité de Lisbonne",
+   "La charte d'Oslo"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "En quelle année l'accord de Paris sur le climat a-t-il été signé ?",
+  "options": [
+   "2009",
+   "2012",
+   "2015",
+   "2018"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle langue compte le plus de locuteurs natifs en Europe ?",
+  "options": [
+   "L'allemand",
+   "Le français",
+   "Le russe",
+   "L'italien"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel alphabet est utilisé pour écrire le russe ?",
+  "options": [
+   "Le cyrillique",
+   "Le grec",
+   "Le latin",
+   "L'araméen"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel alphabet est utilisé pour écrire l'arabe ?",
+  "options": [
+   "Le cyrillique",
+   "L'alphabet latin",
+   "L'alphabet arabe",
+   "L'alphabet hébreu"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel alphabet est utilisé pour écrire le grec ?",
+  "options": [
+   "Le cyrillique",
+   "L'alphabet grec",
+   "L'alphabet latin",
+   "Le linéraire A"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Dans quel pays le papier a-t-il été inventé ?",
+  "options": [
+   "L'Égypte",
+   "La Chine",
+   "L'Inde",
+   "La Mésopotamie"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "La boussole a été inventée dans quelle civilisation ?",
+  "options": [
+   "La Chine",
+   "L'Égypte",
+   "La Grèce",
+   "Rome"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle est la devise de la France ?",
+  "options": [
+   "Liberté, Égalité, Fraternité",
+   "Patrie, Loyauté, Discipline",
+   "Travail, Famille, Patrie",
+   "Unité, Paix, Progrès"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel est l'hymne national français ?",
+  "options": [
+   "L'Internationale",
+   "La Marseillaise",
+   "Le Chant des partisans",
+   "La Carmagnole"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel jour la France célèbre-t-elle sa fête nationale ?",
+  "options": [
+   "Le 11 novembre",
+   "Le 14 juillet",
+   "Le 1er mai",
+   "Le 8 mai"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle est la devise olympique ?",
+  "options": [
+   "Citius, Altius, Fortius",
+   "Omnia vincit amor",
+   "Per aspera ad astra",
+   "Veni, vidi, vici"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Laquelle de ces couleurs ne figure pas sur les anneaux olympiques ?",
+  "options": [
+   "Le bleu",
+   "Le jaune",
+   "Le violet",
+   "Le vert"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel oiseau figure sur le drapeau du Mexique ?",
+  "options": [
+   "Le condor",
+   "L'aigle",
+   "Le colibri",
+   "Le quetzal"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "La fleur de cerisier est un symbole de quel pays ?",
+  "options": [
+   "La Chine",
+   "La Corée",
+   "Le Japon",
+   "La Thaïlande"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle plante est un symbole national de l'Écosse ?",
+  "options": [
+   "Le chardon",
+   "Le liseron",
+   "Le lin",
+   "Le houx"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quels pays sont associés aux sabots et aux moulins à vent ?",
+  "options": [
+   "La Belgique",
+   "Les Pays-Bas",
+   "L'Allemagne",
+   "Le Danemark"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel monument indien est un symbole d'amour ?",
+  "options": [
+   "Le Taj Mahal",
+   "Le fort Rouge",
+   "Qutb Minar",
+   "Le palais des Vents"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle ville est surnommée la Ville éternelle ?",
+  "options": [
+   "Athènes",
+   "Rome",
+   "Alexandrie",
+   "Carthage"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle cathédrale parisienne est célèbre pour ses gargouilles ?",
+  "options": [
+   "Saint-Germain-des-Prés",
+   "Notre-Dame de Paris",
+   "La Madeleine",
+   "Saint-Sulpice"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle pyramide égyptienne est la plus grande ?",
+  "options": [
+   "La pyramide de Khéops",
+   "La pyramide de Khephren",
+   "La pyramide de Mykérinos",
+   "La pyramide rouge"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "La statue de la Liberté à New York est un don de quel pays ?",
+  "options": [
+   "La France",
+   "L'Angleterre",
+   "L'Italie",
+   "L'Espagne"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel genre littéraire Jules Verne a-t-il largement popularisé ?",
+  "options": [
+   "La fantasy",
+   "La science-fiction",
+   "Le polar",
+   "L'horreur"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle institution française conserve le patrimoine documentaire national ?",
+  "options": [
+   "La BnF",
+   "L'INA",
+   "Les Archives nationales",
+   "Le Centre Pompidou"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Que signifie l'acronyme BnF ?",
+  "options": [
+   "Bibliothèque nationale de France",
+   "Bureau national de la France",
+   "Bibliothèque nationale fédérale",
+   "Base de données nationale française"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle encyclopédie française a été publiée au XVIIIe siècle ?",
+  "options": [
+   "L'Encyclopédie",
+   "Le Dictionnaire de l'Académie",
+   "La Grande Encyclopédie",
+   "L'Encyclopédie universelle"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Qui a codirigé L'Encyclopédie avec Diderot ?",
+  "options": [
+   "Voltaire",
+   "Jean le Rond d'Alembert",
+   "Rousseau",
+   "Montesquieu"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Qui a écrit Du contrat social ?",
+  "options": [
+   "Voltaire",
+   "Rousseau",
+   "Diderot",
+   "Montesquieu"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Qui a écrit L'Esprit des lois ?",
+  "options": [
+   "Rousseau",
+   "Montesquieu",
+   "Voltaire",
+   "Diderot"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel instrument mesure le temps ?",
+  "options": [
+   "L'horloge",
+   "Le compas",
+   "L'équerre",
+   "Le rapporteur"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Combien de jours compte une année bissextile ?",
+  "options": [
+   "365",
+   "366",
+   "364",
+   "367"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Combien de secondes compte une heure ?",
+  "options": [
+   "3 600",
+   "60",
+   "6 000",
+   "36 000"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel est le symbole chimique du plomb ?",
+  "options": [
+   "Pb",
+   "Pl",
+   "Pd",
+   "Pg"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel est le symbole chimique de l'argent ?",
+  "options": [
+   "Ag",
+   "Ar",
+   "Gd",
+   "Au"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel est le symbole chimique de l'étain ?",
+  "options": [
+   "Sn",
+   "Ti",
+   "Pb",
+   "Zn"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Combien de côtés compte un hexagone ?",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Combien de degrés mesure un angle droit ?",
+  "options": [
+   "45°",
+   "90°",
+   "180°",
+   "360°"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Combien de degrés compte la somme des angles d'un triangle ?",
+  "options": [
+   "90°",
+   "180°",
+   "270°",
+   "360°"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle figure géométrique compte cinq côtés ?",
+  "options": [
+   "L'hexagone",
+   "Le pentagone",
+   "Le dodécagone",
+   "L'octogone"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel est le résultat de 12 × 8 ?",
+  "options": [
+   "88",
+   "96",
+   "104",
+   "84"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel est le plus petit nombre premier ?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Combien de minutes compte une journée ?",
+  "options": [
+   "1 400",
+   "1 440",
+   "1 500",
+   "1 340"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Combien de bits compte un octet ?",
+  "options": [
+   "4",
+   "8",
+   "16",
+   "32"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel composant informatique stocke les données à long terme ?",
+  "options": [
+   "La RAM",
+   "Le disque dur",
+   "Le processeur",
+   "La carte graphique"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Que signifie l'acronyme HTML ?",
+  "options": [
+   "HyperText Markup Language",
+   "HighText Machine Language",
+   "Hyperlink and Text Management Language",
+   "Home Tool Markup Language"
+  ],
+  "reponse": 0
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quel protocole sécurise les échanges sur le web ?",
+  "options": [
+   "HTTP",
+   "HTTPS",
+   "FTP",
+   "SMTP"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Qui a fondé Microsoft avec Paul Allen ?",
+  "options": [
+   "Steve Jobs",
+   "Bill Gates",
+   "Elon Musk",
+   "Larry Page"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Qui a fondé Apple avec Steve Wozniak ?",
+  "options": [
+   "Bill Gates",
+   "Steve Jobs",
+   "Jeff Bezos",
+   "Mark Zuckerberg"
+  ],
+  "reponse": 1
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Quelle entreprise a développé le système Android ?",
+  "options": [
+   "Apple",
+   "Microsoft",
+   "Google",
+   "Samsung"
+  ],
+  "reponse": 2
+ },
+ {
+  "categorie": "Cuisine et culture générale",
+  "question": "Ada Lovelace est considérée comme quoi ?",
+  "options": [
+   "La première programmeuse",
+   "La première physicienne",
+   "La première astronaute",
+   "La première mathématicienne de l'Antiquité"
+  ],
+  "reponse": 0
+ }
+]
