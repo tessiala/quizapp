@@ -14,8 +14,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Restore question bank
-        run: gzip -dc app/src/main/assets/questions.json.gz > app/src/main/assets/questions.json
+      - name: Restore original question bank
+        run: |
+          if [ -f QuizApp.zip ]; then
+            entry=$(unzip -Z1 QuizApp.zip | grep -E '(^|/)app/src/main/assets/questions.json$' | head -n 1)
+            test -n "$entry"
+            unzip -p QuizApp.zip "$entry" > app/src/main/assets/questions.json
+          else
+            echo "Ajoute le fichier QuizApp.zip à la racine du dépôt."
+            exit 1
+          fi
 
       - uses: actions/setup-java@v4
         with:
