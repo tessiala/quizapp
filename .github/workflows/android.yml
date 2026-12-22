@@ -25,7 +25,7 @@ jobs:
           chmod +x gradlew
           test -f app/src/main/assets/questions.json
 
-      - name: Configure Android Gradle Plugin repository
+      - name: Configure Maven repositories
         run: |
           cat > settings.gradle <<'EOF'
           pluginManagement {
@@ -33,6 +33,12 @@ jobs:
                   google()
                   mavenCentral()
                   gradlePluginPortal()
+              }
+          }
+          dependencyResolutionManagement {
+              repositories {
+                  google()
+                  mavenCentral()
               }
           }
           EOF
