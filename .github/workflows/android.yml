@@ -25,6 +25,19 @@ jobs:
           chmod +x gradlew
           test -f app/src/main/assets/questions.json
 
+      - name: Configure Android Gradle Plugin repository
+        run: |
+          cat > settings.gradle <<'EOF'
+          pluginManagement {
+              repositories {
+                  google()
+                  mavenCentral()
+                  gradlePluginPortal()
+              }
+          }
+          EOF
+          cat /tmp/quizapp-source/QuizApp/settings.gradle >> settings.gradle
+
       - name: Set up Java
         uses: actions/setup-java@v4
         with:
